@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style/appStyle.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <title>Weather App</title>
+</head>
+<body>
+
+<div class="Weather-app">
+ <header>
+    <form id="input-form">
+      <input type="search" class="space" placeholder="Enter a city" required/>
+       <button type="submit" name="search" class="submit-button">Search</button>
+    </form>
+ </header>
+
+ <main>
+   
+    <h1 class="current-city">
+        Thohoyandou
+    </h1>
+    
+    <div class="current-weather">
+        <p class="parag">
+            Sunday 21:23, Partly Cloudy
+            <br/>
+            Humididty: <strong>70%</strong>, 
+            Wind: <strong>5 khm/h</strong>
+
+        </p> 
+
+    <div class="current-temp">
+       <span class="sunny">🌤️</span
+        ><span class="degree">31</span
+        ><span class="celc">&degC</span>  
+    </div>
+    </div>
+
+   <!-- <div>
+        <ul>
+            <li>
+                Mon🌤️
+             <br/>
+                <strong>29&degC - 31&degC</strong>
+            </li>
+            <li>
+                Tue☀️
+                <br/>
+                <strong>27&degC - 30&degC</strong>
+            </li>
+            <li>
+                Wed🌧️
+                <br/>
+                <strong>25&degC - 28&degC</strong>
+            </li>
+            <li>
+                Thur🌧️
+                <br/>
+                <strong>18&degC - 22&degC</strong>
+            </li>
+            <li>
+                Fri🌥️
+                <br/>
+                <strong>21&degC - 24&degC</strong>
+            </li>
+        </ul>
+    </div> -->
+    
+  </main>
+    <footer>
+        This project was coded by <a href="name">Ntsibiseng Leshabana</a>
+    </footer>
+</div>
+
+<script src="weather.js" defer></script>
+</body>
+</html>
